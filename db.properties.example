@@ -1,0 +1,4 @@
+# Salin menjadi db.properties dan sesuaikan kredensial SQL Server lokal Anda
+db.url=jdbc:sqlserver://localhost:1433;databaseName=db_rental_kamera;encrypt=true;trustServerCertificate=true;loginTimeout=5;
+db.user=sa
+db.password=GANTI_PASSWORD_LOKAL

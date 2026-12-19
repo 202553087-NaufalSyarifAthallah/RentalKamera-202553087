@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Demo OOP Rental Kamera (Hari 1)",
+            "request": "launch",
+            "mainClass": "rentalkamera.Main"
+        }
+    ]
+}
