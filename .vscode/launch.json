@@ -3,7 +3,7 @@
     "configurations": [
         {
             "type": "java",
-            "name": "Demo OOP Rental Kamera (Hari 1)",
+            "name": "Jalankan GUI Rental Kamera (Hari 2)",
             "request": "launch",
             "mainClass": "rentalkamera.Main"
         }
