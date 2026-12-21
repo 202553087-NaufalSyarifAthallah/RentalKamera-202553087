@@ -13,11 +13,11 @@ import javax.swing.border.EmptyBorder;
 import rentalkamera.model.Petugas;
 import rentalkamera.util.ModernUI;
 
-/** Jendela utama Hari 2: Login + CRUD Data Penyewa. */
+/** Jendela utama setelah login petugas (progres Hari 3: Master Penyewa & Perlengkapan). */
 public class MenuUtama extends JFrame {
 
     public MenuUtama(Petugas petugas) {
-        super("Sistem Informasi Rental Kamera — UAS PBO (Hari 2)");
+        super("Sistem Informasi Rental Kamera — UAS PBO (NIM 202553087)");
         setLayout(new BorderLayout());
 
         JPanel header = new JPanel(new BorderLayout());
@@ -37,10 +37,11 @@ public class MenuUtama extends JFrame {
         JTabbedPane tabs = new JTabbedPane();
         tabs.setFont(new Font("SansSerif", Font.BOLD, 12));
         tabs.addTab("Data Penyewa", new FormPenyewa());
+        tabs.addTab("Data Perlengkapan", new FormPerlengkapan());
 
         add(header, BorderLayout.NORTH);
         add(tabs, BorderLayout.CENTER);
-        setSize(980, 620);
+        setSize(1040, 660);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
     }
