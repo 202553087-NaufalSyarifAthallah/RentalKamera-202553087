@@ -13,7 +13,7 @@ import javax.swing.border.EmptyBorder;
 import rentalkamera.model.Petugas;
 import rentalkamera.util.ModernUI;
 
-/** Jendela utama setelah login petugas (progres Hari 4: Master + Transaksi Sewa & Kembali). */
+/** Jendela utama setelah login petugas. */
 public class MenuUtama extends JFrame {
 
     public MenuUtama(Petugas petugas) {
@@ -39,6 +39,7 @@ public class MenuUtama extends JFrame {
         tabs.addTab("Data Penyewa", new FormPenyewa());
         tabs.addTab("Data Perlengkapan", new FormPerlengkapan());
         tabs.addTab("Transaksi Sewa & Kembali", new FormTransaksi(petugas));
+        tabs.addTab("Laporan (L1 & L2)", new FormLaporan());
 
         add(header, BorderLayout.NORTH);
         add(tabs, BorderLayout.CENTER);
